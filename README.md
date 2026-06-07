@@ -1,0 +1,2 @@
+# image-gallery
+A responsive image gallery  web application designed with a clean UI and interactive layout, allowing users to browse and view images smoothly with an enhanced  user experience.
